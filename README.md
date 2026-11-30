@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Introducing P95 Bench – Find the Best AI Model for Performance](https://qainsights.com/introducing-p95-bench-find-the-best-ai-model-for-performance/)
 - [AWS Emulator Hands-On: Test S3 and KMS Locally on Linux](https://qainsights.com/aws-emulator-hands-on-test-s3-and-kms-locally-on-linux/)
 - [Feather Wand 4.0: Make it pass, Workload Designer and More for JMeter](https://qainsights.com/feather-wand-4-0-make-it-pass-workload-designer-and-more-for-jmeter/)
 - [Run Qwen Code with Local Models Using Ollama](https://qainsights.com/run-qwen-code-with-local-models-using-ollama/)
 - [How to Build Your First Devin Skill Using SKILL.md](https://qainsights.com/how-to-build-your-first-devin-skill-using-skill-md/)
-- [Devin CLI vs Devin Cloud: Which One Should You Use?](https://qainsights.com/devin-cli-vs-devin-cloud-which-one-should-you-use/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

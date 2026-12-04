@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [JMeter in Docker in 2026: What’s New in the qainsights/jmeter Image](https://qainsights.com/jmeter-docker-image-2026/)
 - [Introducing P95 Bench – Find the Best AI Model for Performance](https://qainsights.com/introducing-p95-bench-find-the-best-ai-model-for-performance/)
 - [AWS Emulator Hands-On: Test S3 and KMS Locally on Linux](https://qainsights.com/aws-emulator-hands-on-test-s3-and-kms-locally-on-linux/)
 - [Feather Wand 4.0: Make it pass, Workload Designer and More for JMeter](https://qainsights.com/feather-wand-4-0-make-it-pass-workload-designer-and-more-for-jmeter/)
 - [Run Qwen Code with Local Models Using Ollama](https://qainsights.com/run-qwen-code-with-local-models-using-ollama/)
-- [How to Build Your First Devin Skill Using SKILL.md](https://qainsights.com/how-to-build-your-first-devin-skill-using-skill-md/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

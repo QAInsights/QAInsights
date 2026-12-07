@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Feather Wand Free: Try AI in JMeter With No API Key](https://qainsights.com/feather-wand-free-ai-in-jmeter-no-api-key/)
 - [LLM Regression Testing With Promptfoo Derived Metrics](https://qainsights.com/llm-regression-testing/)
 - [JMeter in Docker in 2026: What’s New in the qainsights/jmeter Image](https://qainsights.com/jmeter-docker-image-2026/)
 - [Introducing P95 Bench – Find the Best AI Model for Performance](https://qainsights.com/introducing-p95-bench-find-the-best-ai-model-for-performance/)
 - [AWS Emulator Hands-On: Test S3 and KMS Locally on Linux](https://qainsights.com/aws-emulator-hands-on-test-s3-and-kms-locally-on-linux/)
-- [Feather Wand 4.0: Make it pass, Workload Designer and More for JMeter](https://qainsights.com/feather-wand-4-0-make-it-pass-workload-designer-and-more-for-jmeter/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

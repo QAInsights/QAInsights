@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [AI Coding Tools Directory with Cost Calculator: A Hands-On Tour of ai.dosa.dev](https://qainsights.com/ai-coding-tools-directory-with-cost-calculator/)
 - [Feather Wand Free: Try AI in JMeter With No API Key](https://qainsights.com/feather-wand-free-ai-in-jmeter-no-api-key/)
 - [LLM Regression Testing With Promptfoo Derived Metrics](https://qainsights.com/llm-regression-testing/)
 - [JMeter in Docker in 2026: What’s New in the qainsights/jmeter Image](https://qainsights.com/jmeter-docker-image-2026/)
 - [Introducing P95 Bench – Find the Best AI Model for Performance](https://qainsights.com/introducing-p95-bench-find-the-best-ai-model-for-performance/)
-- [AWS Emulator Hands-On: Test S3 and KMS Locally on Linux](https://qainsights.com/aws-emulator-hands-on-test-s3-and-kms-locally-on-linux/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

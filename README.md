@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [k6 Native Tracing: Export and Verify OpenTelemetry Spans](https://qainsights.com/k6-native-tracing/)
 - [OpenTelemetry Weaver GenAI: Validate LLM Spans in CI](https://qainsights.com/opentelemetry-weaver-genai-validate-llm-spans/)
 - [inference-perf LLM Load Testing: Hands-On Guide to v0.7.1](https://qainsights.com/inference-perf-llm-load-testing/)
 - [AI Coding Tools Directory with Cost Calculator: A Hands-On Tour of ai.dosa.dev](https://qainsights.com/ai-coding-tools-directory-with-cost-calculator/)
 - [Feather Wand Free: Try AI in JMeter With No API Key](https://qainsights.com/feather-wand-free-ai-in-jmeter-no-api-key/)
-- [LLM Regression Testing With Promptfoo Derived Metrics](https://qainsights.com/llm-regression-testing/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

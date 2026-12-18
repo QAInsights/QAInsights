@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [JMeter AI Workflow: Install Feather Wand in One Command](https://qainsights.com/jmeter-ai-workflow-feather-wand/)
 - [Time to First Token in Ollama: Cold vs Warm on Linux](https://qainsights.com/ollama-time-to-first-token/)
 - [Bedrock Converse Config: Validate It With Promptfoo](https://qainsights.com/bedrock-converse-config/)
 - [k6 Native Tracing: Export and Verify OpenTelemetry Spans](https://qainsights.com/k6-native-tracing/)
 - [OpenTelemetry Weaver GenAI: Validate LLM Spans in CI](https://qainsights.com/opentelemetry-weaver-genai-validate-llm-spans/)
-- [inference-perf LLM Load Testing: Hands-On Guide to v0.7.1](https://qainsights.com/inference-perf-llm-load-testing/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

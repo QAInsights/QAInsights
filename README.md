@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [How to Test Bedrock Streaming Errors With Boto3 on Linux](https://qainsights.com/bedrock-streaming-errors/)
+- [JMeter Load Profile: Design Workload Models with Feather Wand](https://qainsights.com/jmeter-load-profile/)
 - [JMeter Dynamic Correlation: Automate with Feather Wand](https://qainsights.com/jmeter-dynamic-correlation/)
 - [JMeter AI Workflow: Install Feather Wand in One Command](https://qainsights.com/jmeter-ai-workflow-feather-wand/)
 - [Time to First Token in Ollama: Cold vs Warm on Linux](https://qainsights.com/ollama-time-to-first-token/)
-- [Bedrock Converse Config: Validate It With Promptfoo](https://qainsights.com/bedrock-converse-config/)
-- [k6 Native Tracing: Export and Verify OpenTelemetry Spans](https://qainsights.com/k6-native-tracing/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

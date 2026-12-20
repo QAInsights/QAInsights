@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [JMeter MCP Server: Connect Claude Code, Cursor, and Codex](https://qainsights.com/jmeter-mcp-server/)
 - [How to Test Bedrock Streaming Errors With Boto3 on Linux](https://qainsights.com/bedrock-streaming-errors/)
 - [JMeter Load Profile: Design Workload Models with Feather Wand](https://qainsights.com/jmeter-load-profile/)
 - [JMeter Dynamic Correlation: Automate with Feather Wand](https://qainsights.com/jmeter-dynamic-correlation/)
 - [JMeter AI Workflow: Install Feather Wand in One Command](https://qainsights.com/jmeter-ai-workflow-feather-wand/)
-- [Time to First Token in Ollama: Cold vs Warm on Linux](https://qainsights.com/ollama-time-to-first-token/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Run JMeter JMX on Blood Runtime: Benchmarks vs k6 and JMeter](https://qainsights.com/jmeter-blood-runtime-benchmark/)
 - [JMeter MCP Server: Connect Claude Code, Cursor, and Codex](https://qainsights.com/jmeter-mcp-server/)
 - [How to Test Bedrock Streaming Errors With Boto3 on Linux](https://qainsights.com/bedrock-streaming-errors/)
 - [JMeter Load Profile: Design Workload Models with Feather Wand](https://qainsights.com/jmeter-load-profile/)
 - [JMeter Dynamic Correlation: Automate with Feather Wand](https://qainsights.com/jmeter-dynamic-correlation/)
-- [JMeter AI Workflow: Install Feather Wand in One Command](https://qainsights.com/jmeter-ai-workflow-feather-wand/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

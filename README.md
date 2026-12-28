@@ -63,11 +63,11 @@
 
 # 📺 YouTube
 <!-- YOUTUBE:START -->
+- [Find Slow Requests in JMeter with AI | Feather Wand Chat](https://www.youtube.com/watch?v=UFc3l4lSLZI)
 - [Feather Wand 4.0.0 Release Party](https://www.youtube.com/watch?v=jOgI9Tj1RxM)
 - [How did I develop Reqfleet with AI? A Conversation with Kejun Huang](https://www.youtube.com/watch?v=hL57oHpXiFc)
 - [Gift Cabinet](https://www.youtube.com/watch?v=X34TjHXJ1vg)
 - [Getting Started with LoadView: End-to-End Cloud Load Testing Tutorial](https://www.youtube.com/watch?v=s0jYoFP5Ddw)
-- [Quick Links - Kanban style and To-do Chrome Extension](https://www.youtube.com/watch?v=Y6RUJnReCDU)
 <!-- YOUTUBE:END -->
 
 [website]: https://qainsights.com

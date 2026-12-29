@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Playwright MCP Network Mocking: Mock and Abort APIs Locally](https://qainsights.com/playwright-mcp-network-mocking/)
+- [AIPerf LLM Load Testing: Multi-Turn Benchmarks on Linux](https://qainsights.com/aiperf-llm-load-testing/)
 - [Convert OpenAPI and HAR to JMeter Test Plans with Feather Wand](https://qainsights.com/openapi-har-to-jmeter/)
 - [JMeter Ollama: Run Private Local AI with Feather Wand](https://qainsights.com/jmeter-ollama/)
 - [Promptfoo Trace-Based Agent Evals With OpenTelemetry on Linux](https://qainsights.com/promptfoo-trace-based-agent-evals/)
-- [Oximeter: Run JMeter JMX on Blood Runtime vs k6 and JMeter](https://qainsights.com/jmeter-blood-runtime-benchmark/)
-- [JMeter MCP Server: Connect Claude Code, Cursor, and Codex](https://qainsights.com/jmeter-mcp-server/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

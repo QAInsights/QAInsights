@@ -63,11 +63,11 @@
 
 # 📺 YouTube
 <!-- YOUTUBE:START -->
+- [Top 10 JMeter Plugins of 2026, Ranked | PerfAtlas](https://www.youtube.com/watch?v=BlfRdXwRdNk)
 - [JMeter in VS Code: Record, Debug and Run Tests with Feather Wand AI](https://www.youtube.com/watch?v=tFAhWnVVic4)
 - [Fix a JMeter Checkout 404 with AI | Feather Wand Agent Mode](https://www.youtube.com/watch?v=o3DpUi0EL48)
 - [Find Slow Requests in JMeter with AI | Feather Wand Chat](https://www.youtube.com/watch?v=UFc3l4lSLZI)
 - [Feather Wand 4.0.0 Release Party](https://www.youtube.com/watch?v=jOgI9Tj1RxM)
-- [How did I develop Reqfleet with AI? A Conversation with Kejun Huang](https://www.youtube.com/watch?v=hL57oHpXiFc)
 <!-- YOUTUBE:END -->
 
 [website]: https://qainsights.com

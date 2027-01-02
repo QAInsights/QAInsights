@@ -52,11 +52,11 @@
 
 # ✒️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [JMeter AGENTS.md and SKILL.md: Standardize AI Test Plans with Feather Wand 4.3](https://qainsights.com/jmeter-agents-md-skill-md/)
 - [Bedrock AgentCore Regression Testing: Build a CI Gate](https://qainsights.com/bedrock-agentcore-regression-testing/)
 - [JMeter in VS Code: Edit and Run JMX Plans with Feather Wand](https://qainsights.com/jmeter-vs-code-extension/)
 - [JMeter Chaos Testing: Inject Chaos Mesh Faults with Feather Wand](https://qainsights.com/jmeter-chaos-testing/)
 - [Playwright MCP Network Mocking: Mock and Abort APIs Locally](https://qainsights.com/playwright-mcp-network-mocking/)
-- [AIPerf LLM Load Testing: Multi-Turn Benchmarks on Linux](https://qainsights.com/aiperf-llm-load-testing/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
